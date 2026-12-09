@@ -5,7 +5,7 @@
 #include <stdint.h>
 #include <stdlib.h>
 
-#define SIZE 100000000
+#define SIZE 100000
 
 const uint64_t M = 2147483647ULL;
 const uint64_t A = 48271ULL;
